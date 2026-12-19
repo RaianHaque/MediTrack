@@ -6,6 +6,8 @@ import Counter from './models/Counter.js';
 import Patient from './models/Patient.js';
 import Ward from './models/Ward.js';
 import Bed from './models/Bed.js';
+import Admission from './models/Admission.js';
+import AuditLog from './models/AuditLog.js';
 import { nextPatientId } from './services/patientIdService.js';
 
 dotenv.config();
@@ -132,6 +134,8 @@ const seed = async () => {
 
   if (shouldReset) {
     await Promise.all([
+      AuditLog.deleteMany({}),
+      Admission.deleteMany({}),
       Bed.deleteMany({}),
       Ward.deleteMany({}),
       Patient.deleteMany({}),
@@ -147,6 +151,8 @@ const seed = async () => {
     Counter.init(),
     Ward.init(),
     Bed.init(),
+    Admission.init(),
+    AuditLog.init(),
   ]);
 
   let staffUser = null;

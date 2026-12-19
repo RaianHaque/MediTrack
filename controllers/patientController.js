@@ -1,4 +1,5 @@
 import Patient from '../models/Patient.js';
+import Admission from '../models/Admission.js';
 import { nextPatientId } from '../services/patientIdService.js';
 import asyncHandler from '../utils/asyncHandler.js';
 import ApiError from '../utils/ApiError.js';
@@ -89,6 +90,11 @@ export const deletePatient = asyncHandler(async (req, res) => {
   const patient = await Patient.findOne({ _id: req.params.id, isDeleted: false });
   if (!patient) {
     throw new ApiError(404, 'Patient not found');
+  }
+
+  const activeAdmission = await Admission.exists({ patient: patient._id, status: 'admitted' });
+  if (activeAdmission) {
+    throw new ApiError(409, 'Cannot delete a patient with an active admission');
   }
 
   patient.isDeleted = true;

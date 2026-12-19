@@ -7,6 +7,7 @@ import userRoutes from './routes/userRoutes.js';
 import patientRoutes from './routes/patientRoutes.js';
 import wardRoutes from './routes/wardRoutes.js';
 import bedRoutes from './routes/bedRoutes.js';
+import admissionRoutes from './routes/admissionRoutes.js';
 import notFound from './middleware/notFound.js';
 import errorHandler from './middleware/errorHandler.js';
 
@@ -23,6 +24,7 @@ app.use('/api/users', userRoutes);
 app.use('/api/patients', patientRoutes);
 app.use('/api/wards', wardRoutes);
 app.use('/api/beds', bedRoutes);
+app.use('/api/admissions', admissionRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
