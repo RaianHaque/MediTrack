@@ -4,6 +4,8 @@ import connectDB from './config/db.js';
 import User from './models/User.js';
 import Counter from './models/Counter.js';
 import Patient from './models/Patient.js';
+import Ward from './models/Ward.js';
+import Bed from './models/Bed.js';
 import { nextPatientId } from './services/patientIdService.js';
 
 dotenv.config();
@@ -29,6 +31,47 @@ const SEED_USERS = [
     role: 'staff',
   },
 ];
+
+const SEED_WARDS = [
+  { name: 'General Ward A', type: 'general' },
+  { name: 'Cabin Block B', type: 'cabin' },
+  { name: 'ICU', type: 'icu' },
+];
+
+const buildSeedBeds = (wardMap) => {
+  const beds = [];
+  for (let i = 1; i <= 10; i++) {
+    beds.push({
+      bedNumber: `G-${String(i).padStart(2, '0')}`,
+      ward: wardMap.general._id,
+      type: 'general',
+      pricePerDay: 1000,
+      status: 'available',
+      currentAdmission: null,
+    });
+  }
+  for (let i = 1; i <= 5; i++) {
+    beds.push({
+      bedNumber: `C-${String(i).padStart(2, '0')}`,
+      ward: wardMap.cabin._id,
+      type: 'cabin',
+      pricePerDay: 3500,
+      status: 'available',
+      currentAdmission: null,
+    });
+  }
+  for (let i = 1; i <= 3; i++) {
+    beds.push({
+      bedNumber: `ICU-${String(i).padStart(2, '0')}`,
+      ward: wardMap.icu._id,
+      type: 'icu',
+      pricePerDay: 8000,
+      status: 'available',
+      currentAdmission: null,
+    });
+  }
+  return beds;
+};
 
 const SEED_PATIENTS = [
   {
@@ -89,6 +132,8 @@ const seed = async () => {
 
   if (shouldReset) {
     await Promise.all([
+      Bed.deleteMany({}),
+      Ward.deleteMany({}),
       Patient.deleteMany({}),
       Counter.deleteMany({}),
       User.deleteMany({}),
@@ -100,6 +145,8 @@ const seed = async () => {
     User.init(),
     Patient.init(),
     Counter.init(),
+    Ward.init(),
+    Bed.init(),
   ]);
 
   let staffUser = null;
@@ -115,6 +162,27 @@ const seed = async () => {
       staffUser = user;
     }
   }
+
+  const wardMap = {};
+  for (const w of SEED_WARDS) {
+    let ward = await Ward.findOne({ name: w.name });
+    if (!ward) {
+      ward = await Ward.create(w);
+      console.log(`Seeded ward: ${w.name}`);
+    } else {
+      console.log(`Skipped existing ward: ${w.name}`);
+    }
+    wardMap[w.type] = ward;
+  }
+
+  const seedBeds = buildSeedBeds(wardMap);
+  for (const b of seedBeds) {
+    const existing = await Bed.findOne({ bedNumber: b.bedNumber });
+    if (!existing) {
+      await Bed.create(b);
+    }
+  }
+  console.log(`Ensured ${seedBeds.length} beds exist`);
 
   for (const p of SEED_PATIENTS) {
     const existing = await Patient.findOne({ phone: p.phone });

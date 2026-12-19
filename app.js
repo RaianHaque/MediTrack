@@ -5,6 +5,8 @@ import cors from 'cors';
 import authRoutes from './routes/authRoutes.js';
 import userRoutes from './routes/userRoutes.js';
 import patientRoutes from './routes/patientRoutes.js';
+import wardRoutes from './routes/wardRoutes.js';
+import bedRoutes from './routes/bedRoutes.js';
 import notFound from './middleware/notFound.js';
 import errorHandler from './middleware/errorHandler.js';
 
@@ -19,6 +21,8 @@ app.get('/', (req, res) => res.send('MediTrack API is running'));
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/patients', patientRoutes);
+app.use('/api/wards', wardRoutes);
+app.use('/api/beds', bedRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
