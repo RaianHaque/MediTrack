@@ -7,6 +7,7 @@ import Patient from './models/Patient.js';
 import Ward from './models/Ward.js';
 import Bed from './models/Bed.js';
 import Admission from './models/Admission.js';
+import MedicalRecord from './models/MedicalRecord.js';
 import AuditLog from './models/AuditLog.js';
 import { nextPatientId } from './services/patientIdService.js';
 
@@ -135,6 +136,7 @@ const seed = async () => {
   if (shouldReset) {
     await Promise.all([
       AuditLog.deleteMany({}),
+      MedicalRecord.deleteMany({}),
       Admission.deleteMany({}),
       Bed.deleteMany({}),
       Ward.deleteMany({}),
@@ -152,6 +154,7 @@ const seed = async () => {
     Ward.init(),
     Bed.init(),
     Admission.init(),
+    MedicalRecord.init(),
     AuditLog.init(),
   ]);
 
