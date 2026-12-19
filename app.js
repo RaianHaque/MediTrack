@@ -9,6 +9,7 @@ import recordRoutes, { patientRecordRouter } from './routes/recordRoutes.js';
 import wardRoutes from './routes/wardRoutes.js';
 import bedRoutes from './routes/bedRoutes.js';
 import admissionRoutes from './routes/admissionRoutes.js';
+import dashboardRoutes from './routes/dashboardRoutes.js';
 import notFound from './middleware/notFound.js';
 import errorHandler from './middleware/errorHandler.js';
 
@@ -28,6 +29,7 @@ app.use('/api/records', recordRoutes);
 app.use('/api/wards', wardRoutes);
 app.use('/api/beds', bedRoutes);
 app.use('/api/admissions', admissionRoutes);
+app.use('/api/dashboard', dashboardRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
