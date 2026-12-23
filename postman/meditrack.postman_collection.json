@@ -131,11 +131,14 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/auth/login",
+              "raw": "http://localhost:5000/api/auth/login",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "auth",
                 "login"
               ]
@@ -166,11 +169,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/auth/login",
+                  "raw": "http://localhost:5000/api/auth/login",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "auth",
                     "login"
                   ]
@@ -236,11 +242,14 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/auth/login",
+              "raw": "http://localhost:5000/api/auth/login",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "auth",
                 "login"
               ]
@@ -271,11 +280,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/auth/login",
+                  "raw": "http://localhost:5000/api/auth/login",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "auth",
                     "login"
                   ]
@@ -341,11 +353,14 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/auth/login",
+              "raw": "http://localhost:5000/api/auth/login",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "auth",
                 "login"
               ]
@@ -376,11 +391,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/auth/login",
+                  "raw": "http://localhost:5000/api/auth/login",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "auth",
                     "login"
                   ]
@@ -441,11 +459,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/auth/me",
+              "raw": "http://localhost:5000/api/auth/me",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "auth",
                 "me"
               ]
@@ -459,11 +480,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/auth/me",
+                  "raw": "http://localhost:5000/api/auth/me",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "auth",
                     "me"
                   ]
@@ -518,11 +542,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/users?role=doctor",
+              "raw": "http://localhost:5000/api/users?role=doctor",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "users"
               ],
               "query": [
@@ -541,11 +568,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/users?role=doctor",
+                  "raw": "http://localhost:5000/api/users?role=doctor",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "users"
                   ],
                   "query": [
@@ -609,25 +639,18 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/patients",
+              "raw": "http://localhost:5000/api/patients",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Creates patient and saves patientId.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Creates patient and saves patientId.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"Newman Patient One\",\n  \"dob\": \"1993-05-15\",\n  \"gender\": \"male\",\n  \"phone\": \"01755000001\",\n  \"bloodGroup\": \"A+\",\n  \"address\": \"Dhaka\",\n  \"emergencyContact\": {\n    \"name\": \"Relative One\",\n    \"phone\": \"01755000011\"\n  },\n  \"allergies\": [\n    \"None\"\n  ]\n}",
@@ -650,11 +673,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/patients",
+                  "raw": "http://localhost:5000/api/patients",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients"
                   ]
                 },
@@ -726,25 +752,18 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/patients",
+              "raw": "http://localhost:5000/api/patients",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Creates second patient and saves patientId2.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Creates second patient and saves patientId2.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"Newman Patient Two\",\n  \"dob\": \"1995-09-20\",\n  \"gender\": \"female\",\n  \"phone\": \"01755000002\",\n  \"bloodGroup\": \"O+\",\n  \"address\": \"Chattogram\"\n}",
@@ -767,11 +786,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/patients",
+                  "raw": "http://localhost:5000/api/patients",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients"
                   ]
                 },
@@ -838,11 +860,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/patients?page=1&limit=20",
+              "raw": "http://localhost:5000/api/patients?page=1&limit=20",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients"
               ],
               "query": [
@@ -856,17 +881,7 @@
                 }
               ]
             },
-            "description": "Required role: admin, staff, or doctor (uses staffToken). Lists non-deleted patients.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            }
+            "description": "Required role: admin, staff, or doctor (uses collection adminToken). Lists non-deleted patients."
           },
           "response": [
             {
@@ -875,11 +890,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/patients?page=1&limit=20",
+                  "raw": "http://localhost:5000/api/patients?page=1&limit=20",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients"
                   ],
                   "query": [
@@ -946,11 +964,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/patients?search=Newman",
+              "raw": "http://localhost:5000/api/patients?search=Newman",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients"
               ],
               "query": [
@@ -960,17 +981,7 @@
                 }
               ]
             },
-            "description": "Required role: admin, staff, or doctor (uses staffToken). Searches patients by name/phone/patientId.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            }
+            "description": "Required role: admin, staff, or doctor (uses collection adminToken). Searches patients by name/phone/patientId."
           },
           "response": [
             {
@@ -979,11 +990,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/patients?search=Newman",
+                  "raw": "http://localhost:5000/api/patients?search=Newman",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients"
                   ],
                   "query": [
@@ -1045,26 +1059,19 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/patients/{{patientId}}",
+              "raw": "http://localhost:5000/api/patients/{{patientId}}",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients",
                 "{{patientId}}"
               ]
             },
-            "description": "Required role: admin, staff, or doctor (uses staffToken). Fetches patientId.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            }
+            "description": "Required role: admin, staff, or doctor (uses collection adminToken). Fetches patientId."
           },
           "response": [
             {
@@ -1073,11 +1080,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/patients/{{patientId}}",
+                  "raw": "http://localhost:5000/api/patients/{{patientId}}",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients",
                     "{{patientId}}"
                   ]
@@ -1139,26 +1149,19 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/patients/{{patientId}}",
+              "raw": "http://localhost:5000/api/patients/{{patientId}}",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients",
                 "{{patientId}}"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Updates patient details.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Updates patient details.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"address\": \"Updated Dhanmondi Address\"\n}",
@@ -1181,11 +1184,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/patients/{{patientId}}",
+                  "raw": "http://localhost:5000/api/patients/{{patientId}}",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients",
                     "{{patientId}}"
                   ]
@@ -1258,11 +1264,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/wards",
+              "raw": "http://localhost:5000/api/wards",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "wards"
               ]
             },
@@ -1275,11 +1284,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/wards",
+                  "raw": "http://localhost:5000/api/wards",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "wards"
                   ]
                 },
@@ -1328,11 +1340,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/beds?status=available&limit=50",
+              "raw": "http://localhost:5000/api/beds?status=available&limit=50",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "beds"
               ],
               "query": [
@@ -1355,11 +1370,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/beds?status=available&limit=50",
+                  "raw": "http://localhost:5000/api/beds?status=available&limit=50",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "beds"
                   ],
                   "query": [
@@ -1420,11 +1438,14 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/beds/{{bedId2}}/status",
+              "raw": "http://localhost:5000/api/beds/{{bedId2}}/status",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "beds",
                 "{{bedId2}}",
                 "status"
@@ -1453,11 +1474,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/beds/{{bedId2}}/status",
+                  "raw": "http://localhost:5000/api/beds/{{bedId2}}/status",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "beds",
                     "{{bedId2}}",
                     "status"
@@ -1519,11 +1543,14 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/beds/{{bedId2}}/status",
+              "raw": "http://localhost:5000/api/beds/{{bedId2}}/status",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "beds",
                 "{{bedId2}}",
                 "status"
@@ -1552,11 +1579,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/beds/{{bedId2}}/status",
+                  "raw": "http://localhost:5000/api/beds/{{bedId2}}/status",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "beds",
                     "{{bedId2}}",
                     "status"
@@ -1625,25 +1655,18 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/admissions",
+              "raw": "http://localhost:5000/api/admissions",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "admissions"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Atomically occupies bedId and saves admissionId.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Atomically occupies bedId and saves admissionId.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"patientId\": \"{{patientId}}\",\n  \"bedId\": \"{{bedId}}\",\n  \"doctorId\": \"{{doctorId}}\",\n  \"reason\": \"Routine cardiac monitoring\"\n}",
@@ -1666,11 +1689,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/admissions",
+                  "raw": "http://localhost:5000/api/admissions",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "admissions"
                   ]
                 },
@@ -1735,26 +1761,19 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/admissions/{{admissionId}}",
+              "raw": "http://localhost:5000/api/admissions/{{admissionId}}",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "admissions",
                 "{{admissionId}}"
               ]
             },
-            "description": "Required role: admin, staff, or doctor (uses staffToken). Gets admission details.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            }
+            "description": "Required role: admin, staff, or doctor (uses collection adminToken). Gets admission details."
           },
           "response": [
             {
@@ -1763,11 +1782,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/admissions/{{admissionId}}",
+                  "raw": "http://localhost:5000/api/admissions/{{admissionId}}",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "admissions",
                     "{{admissionId}}"
                   ]
@@ -1829,27 +1851,20 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/admissions/{{admissionId}}/transfer",
+              "raw": "http://localhost:5000/api/admissions/{{admissionId}}/transfer",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "admissions",
                 "{{admissionId}}",
                 "transfer"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Transfers patient to bedId2 and frees bedId.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Transfers patient to bedId2 and frees bedId.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"newBedId\": \"{{bedId2}}\"\n}",
@@ -1872,11 +1887,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/admissions/{{admissionId}}/transfer",
+                  "raw": "http://localhost:5000/api/admissions/{{admissionId}}/transfer",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "admissions",
                     "{{admissionId}}",
                     "transfer"
@@ -1951,27 +1969,20 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/admissions/{{admissionId}}/discharge",
+              "raw": "http://localhost:5000/api/admissions/{{admissionId}}/discharge",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "admissions",
                 "{{admissionId}}",
                 "discharge"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Computes bill and frees bedId2.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Computes bill and frees bedId2.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"dischargeSummary\": \"Patient stable and discharged\"\n}",
@@ -1994,11 +2005,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/admissions/{{admissionId}}/discharge",
+                  "raw": "http://localhost:5000/api/admissions/{{admissionId}}/discharge",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "admissions",
                     "{{admissionId}}",
                     "discharge"
@@ -2077,27 +2091,20 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/patients/{{patientId}}/records",
+              "raw": "http://localhost:5000/api/patients/{{patientId}}/records",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients",
                 "{{patientId}}",
                 "records"
               ]
             },
-            "description": "Required role: doctor or admin (uses doctorToken). Creates record and saves recordId.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{doctorToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: doctor or admin (uses collection adminToken). Creates record and saves recordId.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"admission\": \"{{admissionId}}\",\n  \"symptoms\": \"Mild chest tightness\",\n  \"diagnosis\": \"Stable angina\",\n  \"vitals\": {\n    \"bp\": \"125/80\",\n    \"pulse\": 78,\n    \"temp\": 36.7,\n    \"spo2\": 98\n  },\n  \"prescription\": [\n    {\n      \"medicine\": \"Aspirin\",\n      \"dose\": \"75mg\",\n      \"frequency\": \"Once daily\",\n      \"days\": 30\n    }\n  ],\n  \"notes\": \"Follow up in 2 weeks\"\n}",
@@ -2120,11 +2127,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/patients/{{patientId}}/records",
+                  "raw": "http://localhost:5000/api/patients/{{patientId}}/records",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients",
                     "{{patientId}}",
                     "records"
@@ -2191,27 +2201,20 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/patients/{{patientId}}/records",
+              "raw": "http://localhost:5000/api/patients/{{patientId}}/records",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients",
                 "{{patientId}}",
                 "records"
               ]
             },
-            "description": "Required role: doctor or admin (uses doctorToken). Staff receives 403.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{doctorToken}}",
-                  "type": "string"
-                }
-              ]
-            }
+            "description": "Required role: doctor or admin (uses collection adminToken). Staff receives 403."
           },
           "response": [
             {
@@ -2220,11 +2223,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/patients/{{patientId}}/records",
+                  "raw": "http://localhost:5000/api/patients/{{patientId}}/records",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients",
                     "{{patientId}}",
                     "records"
@@ -2282,26 +2288,19 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/records/{{recordId}}",
+              "raw": "http://localhost:5000/api/records/{{recordId}}",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "records",
                 "{{recordId}}"
               ]
             },
-            "description": "Required role: doctor or admin (uses doctorToken). Writes READ_RECORD audit log.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{doctorToken}}",
-                  "type": "string"
-                }
-              ]
-            }
+            "description": "Required role: doctor or admin (uses collection adminToken). Writes READ_RECORD audit log."
           },
           "response": [
             {
@@ -2310,11 +2309,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/records/{{recordId}}",
+                  "raw": "http://localhost:5000/api/records/{{recordId}}",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "records",
                     "{{recordId}}"
                   ]
@@ -2376,26 +2378,19 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/records/{{recordId}}",
+              "raw": "http://localhost:5000/api/records/{{recordId}}",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "records",
                 "{{recordId}}"
               ]
             },
-            "description": "Required role: authoring doctor or admin (uses doctorToken). Writes UPDATE_RECORD audit log.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{doctorToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: authoring doctor or admin (uses collection adminToken). Writes UPDATE_RECORD audit log.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"notes\": \"Updated after ECG review\"\n}",
@@ -2418,11 +2413,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/records/{{recordId}}",
+                  "raw": "http://localhost:5000/api/records/{{recordId}}",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "records",
                     "{{recordId}}"
                   ]
@@ -2495,11 +2493,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/dashboard/beds",
+              "raw": "http://localhost:5000/api/dashboard/beds",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "dashboard",
                 "beds"
               ]
@@ -2513,11 +2514,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/dashboard/beds",
+                  "raw": "http://localhost:5000/api/dashboard/beds",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "dashboard",
                     "beds"
                   ]
@@ -2565,11 +2569,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/dashboard/stats",
+              "raw": "http://localhost:5000/api/dashboard/stats",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "dashboard",
                 "stats"
               ]
@@ -2583,11 +2590,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/dashboard/stats",
+                  "raw": "http://localhost:5000/api/dashboard/stats",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "dashboard",
                     "stats"
                   ]
@@ -2637,11 +2647,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/auth/me",
+              "raw": "http://localhost:5000/api/auth/me",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "auth",
                 "me"
               ]
@@ -2658,11 +2671,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/auth/me",
+                  "raw": "http://localhost:5000/api/auth/me",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "auth",
                     "me"
                   ]
@@ -2710,11 +2726,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/patients/{{patientId}}/records",
+              "raw": "http://localhost:5000/api/patients/{{patientId}}/records",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients",
                 "{{patientId}}",
                 "records"
@@ -2739,11 +2758,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/patients/{{patientId}}/records",
+                  "raw": "http://localhost:5000/api/patients/{{patientId}}/records",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients",
                     "{{patientId}}",
                     "records"
@@ -2804,11 +2826,14 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/auth/register",
+              "raw": "http://localhost:5000/api/auth/register",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "auth",
                 "register"
               ]
@@ -2846,11 +2871,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/auth/register",
+                  "raw": "http://localhost:5000/api/auth/register",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "auth",
                     "register"
                   ]
@@ -2919,25 +2947,18 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/patients",
+              "raw": "http://localhost:5000/api/patients",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients"
               ]
             },
             "description": "Required role: admin or staff. Empty payload fails Zod validation with 400.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
             "body": {
               "mode": "raw",
               "raw": "{}",
@@ -2960,11 +2981,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/patients",
+                  "raw": "http://localhost:5000/api/patients",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients"
                   ]
                 },
@@ -3027,11 +3051,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/patients/000000000000000000000000",
+              "raw": "http://localhost:5000/api/patients/000000000000000000000000",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "patients",
                 "000000000000000000000000"
               ]
@@ -3045,11 +3072,14 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "{{baseUrl}}/patients/000000000000000000000000",
+                  "raw": "http://localhost:5000/api/patients/000000000000000000000000",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "patients",
                     "000000000000000000000000"
                   ]
@@ -3101,25 +3131,18 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/admissions",
+              "raw": "http://localhost:5000/api/admissions",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "admissions"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Occupies bedId with patientId2 for 409 tests.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Occupies bedId with patientId2 for 409 tests.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"patientId\": \"{{patientId2}}\",\n  \"bedId\": \"{{bedId}}\",\n  \"doctorId\": \"{{doctorId}}\",\n  \"reason\": \"Conflict check admission\"\n}",
@@ -3142,11 +3165,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/admissions",
+                  "raw": "http://localhost:5000/api/admissions",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "admissions"
                   ]
                 },
@@ -3214,25 +3240,18 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/admissions",
+              "raw": "http://localhost:5000/api/admissions",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "admissions"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Triggers 409 Bed not available.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Triggers 409 Bed not available.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"patientId\": \"{{patientId}}\",\n  \"bedId\": \"{{bedId}}\",\n  \"doctorId\": \"{{doctorId}}\",\n  \"reason\": \"Should fail: bed occupied\"\n}",
@@ -3255,11 +3274,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/admissions",
+                  "raw": "http://localhost:5000/api/admissions",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "admissions"
                   ]
                 },
@@ -3327,25 +3349,18 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/admissions",
+              "raw": "http://localhost:5000/api/admissions",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "admissions"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Triggers 409 Patient already has an active admission.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Triggers 409 Patient already has an active admission.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"patientId\": \"{{patientId2}}\",\n  \"bedId\": \"{{bedId2}}\",\n  \"doctorId\": \"{{doctorId}}\",\n  \"reason\": \"Should fail: patient already admitted\"\n}",
@@ -3368,11 +3383,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/admissions",
+                  "raw": "http://localhost:5000/api/admissions",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "admissions"
                   ]
                 },
@@ -3439,27 +3457,20 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/admissions/{{admissionId}}/discharge",
+              "raw": "http://localhost:5000/api/admissions/{{admissionId}}/discharge",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "admissions",
                 "{{admissionId}}",
                 "discharge"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Discharges patientId2 and frees bedId.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Discharges patientId2 and frees bedId.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"dischargeSummary\": \"Discharged after conflict test\"\n}",
@@ -3482,11 +3493,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/admissions/{{admissionId}}/discharge",
+                  "raw": "http://localhost:5000/api/admissions/{{admissionId}}/discharge",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "admissions",
                     "{{admissionId}}",
                     "discharge"
@@ -3556,27 +3570,20 @@
               }
             ],
             "url": {
-              "raw": "{{baseUrl}}/admissions/{{admissionId}}/discharge",
+              "raw": "http://localhost:5000/api/admissions/{{admissionId}}/discharge",
+              "protocol": "http",
               "host": [
-                "{{baseUrl}}"
+                "localhost"
               ],
+              "port": "5000",
               "path": [
+                "api",
                 "admissions",
                 "{{admissionId}}",
                 "discharge"
               ]
             },
-            "description": "Required role: admin or staff (uses staffToken). Already discharged returns 400.",
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "{{staffToken}}",
-                  "type": "string"
-                }
-              ]
-            },
+            "description": "Required role: admin or staff (uses collection adminToken). Already discharged returns 400.",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"dischargeSummary\": \"Second discharge attempt\"\n}",
@@ -3599,11 +3606,14 @@
                   }
                 ],
                 "url": {
-                  "raw": "{{baseUrl}}/admissions/{{admissionId}}/discharge",
+                  "raw": "http://localhost:5000/api/admissions/{{admissionId}}/discharge",
+                  "protocol": "http",
                   "host": [
-                    "{{baseUrl}}"
+                    "localhost"
                   ],
+                  "port": "5000",
                   "path": [
+                    "api",
                     "admissions",
                     "{{admissionId}}",
                     "discharge"

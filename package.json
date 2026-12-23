@@ -1,14 +1,22 @@
 {
   "name": "meditrack-api",
   "version": "1.0.0",
-  "description": "Backend REST API for hospital patient records, admissions, transfers, discharge, and bed capacity management",
+  "description": "Hospital patient records, admissions, transfers, discharge, and bed capacity management (Express API + React portal)",
   "main": "server.js",
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js",
+    "server": "nodemon server.js",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"cyan,magenta\" \"npm run server\" \"npm run client\"",
     "seed": "node seed.js",
     "test": "cross-env NODE_ENV=test node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand"
+  },
+  "nodemonConfig": {
+    "ignore": [
+      "client/*",
+      "node_modules/*"
+    ]
   },
   "jest": {
     "testEnvironment": "node",
@@ -26,6 +34,7 @@
     "zod": "^3.0.0"
   },
   "devDependencies": {
+    "concurrently": "^9.1.2",
     "cross-env": "^7.0.0",
     "jest": "^29.0.0",
     "nodemon": "^2.0.22",
